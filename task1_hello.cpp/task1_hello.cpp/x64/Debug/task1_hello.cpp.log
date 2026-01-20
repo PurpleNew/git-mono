@@ -1,0 +1,3 @@
+﻿  task1hello.cpp
+C:\Users\Asus\Desktop\stage1_submission\task1_hello.cpp\task1_hello.cpp\task1hello.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  task1_hello.cpp.vcxproj -> C:\Users\Asus\Desktop\stage1_submission\task1_hello.cpp\x64\Debug\task1_hello.cpp.exe
